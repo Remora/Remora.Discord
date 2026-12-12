@@ -46,6 +46,11 @@ public enum EmbedType
     Video,
 
     /// <summary>
+    /// An audio embed.
+    /// </summary>
+    Audio,
+
+    /// <summary>
     /// An animated gif embed.
     /// </summary>
     GIFV,
@@ -58,5 +63,15 @@ public enum EmbedType
     /// <summary>
     /// A link embed.
     /// </summary>
-    Link
+    Link,
+
+    /// <summary>
+    /// A poll result embed.
+    /// </summary>
+    PollResult,
+
+    /// <summary>
+    /// A link preview built from Discord components.
+    /// </summary>
+    Components
 }
