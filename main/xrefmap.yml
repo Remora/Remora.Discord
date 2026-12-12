@@ -5568,6 +5568,18 @@ references:
   commentId: F:Remora.Discord.API.Abstractions.Objects.EmbedType.Article
   fullName: Remora.Discord.API.Abstractions.Objects.EmbedType.Article
   nameWithType: EmbedType.Article
+- uid: Remora.Discord.API.Abstractions.Objects.EmbedType.Audio
+  name: Audio
+  href: api/Remora.Discord.API.Abstractions.Objects.EmbedType.html#Audio
+  commentId: F:Remora.Discord.API.Abstractions.Objects.EmbedType.Audio
+  fullName: Remora.Discord.API.Abstractions.Objects.EmbedType.Audio
+  nameWithType: EmbedType.Audio
+- uid: Remora.Discord.API.Abstractions.Objects.EmbedType.Components
+  name: Components
+  href: api/Remora.Discord.API.Abstractions.Objects.EmbedType.html#Components
+  commentId: F:Remora.Discord.API.Abstractions.Objects.EmbedType.Components
+  fullName: Remora.Discord.API.Abstractions.Objects.EmbedType.Components
+  nameWithType: EmbedType.Components
 - uid: Remora.Discord.API.Abstractions.Objects.EmbedType.GIFV
   name: GIFV
   href: api/Remora.Discord.API.Abstractions.Objects.EmbedType.html#GIFV
@@ -5586,6 +5598,12 @@ references:
   commentId: F:Remora.Discord.API.Abstractions.Objects.EmbedType.Link
   fullName: Remora.Discord.API.Abstractions.Objects.EmbedType.Link
   nameWithType: EmbedType.Link
+- uid: Remora.Discord.API.Abstractions.Objects.EmbedType.PollResult
+  name: PollResult
+  href: api/Remora.Discord.API.Abstractions.Objects.EmbedType.html#PollResult
+  commentId: F:Remora.Discord.API.Abstractions.Objects.EmbedType.PollResult
+  fullName: Remora.Discord.API.Abstractions.Objects.EmbedType.PollResult
+  nameWithType: EmbedType.PollResult
 - uid: Remora.Discord.API.Abstractions.Objects.EmbedType.Rich
   name: Rich
   href: api/Remora.Discord.API.Abstractions.Objects.EmbedType.html#Rich
